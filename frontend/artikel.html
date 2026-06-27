@@ -8,16 +8,16 @@
   </head>
   <body>
     <header>
-      <h1>Website Zulfa</h1>
+      <h1>Zulfa's Travel Logs</h1>
       <nav>
         <ul>
-          <li><a href="profile.html#prof">Home</a></li>
-          <li><a href="profile.html#tentang">Tentang Saya</a></li>
-          <li><a href="profile.html#hobi">Hobi</a></li>
-          <li><a href="profile.html#goals">Goals</a></li>
-          <li><a href="profile.html#fav">Favorit</a></li>
-          <li><a href="profile.html#kontak">Kontak</a></li>
-          <li><a href="profile.html#art">Artikel</a></li>
+          <li><a href="profile.html#prof">Beranda</a></li>
+          <li><a href="profile.html#tentang">Jurnal</a></li>
+          <li><a href="profile.html#hobi">Aktivitas</a></li>
+          <li><a href="profile.html#goals">Destinasi</a></li>
+          <li><a href="profile.html#fav">Preferensi</a></li>
+          <li><a href="profile.html#kontak">Hubungi Kami</a></li>
+          <li><a href="profile.html#art">Tulis Artikel</a></li>
         </ul>
       </nav>
     </header>
@@ -65,7 +65,9 @@
       };
 
       async function loadArticles() {
-        const response = await fetch("https://pertemuan-13-zulfa.vercel.app/articles");
+        const response = await fetch(
+          "https://pertemuan-13-zulfa.vercel.app/articles",
+        );
         const articles = await response.json();
 
         const list = document.getElementById("article-list");
@@ -114,17 +116,20 @@
         }
 
         if (editId === null) {
-          const response = await fetch("https://pertemuan-13-zulfa.vercel.app/articles", {
-            method: "POST",
-            headers: {
-              "Content-Type": "application/json",
+          const response = await fetch(
+            "https://pertemuan-13-zulfa.vercel.app/articles",
+            {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify({
+                title,
+                content,
+                image,
+              }),
             },
-            body: JSON.stringify({
-              title,
-              content,
-              image,
-            }),
-          });
+          );
 
           if (response.ok) {
             if (Notification.permission !== "granted") {
@@ -134,22 +139,25 @@
             if (Notification.permission === "granted") {
               new Notification("📰 Artikel Baru", {
                 body: `${title} berhasil ditambahkan`,
-                icon: "nara.jpg",
+                icon: "travel_hero.png",
               });
             }
           }
         } else {
-          await fetch(`https://pertemuan-13-zulfa.vercel.app/articles/${editId}`, {
-            method: "PUT",
-            headers: {
-              "Content-Type": "application/json",
+          await fetch(
+            `https://pertemuan-13-zulfa.vercel.app/articles/${editId}`,
+            {
+              method: "PUT",
+              headers: {
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify({
+                title,
+                content,
+                image,
+              }),
             },
-            body: JSON.stringify({
-              title,
-              content,
-              image,
-            }),
-          });
+          );
 
           editId = null;
         }

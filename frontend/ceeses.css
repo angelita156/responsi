@@ -9,15 +9,15 @@ body {
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  background: linear-gradient(135deg, #87ceeb, 30%, #e8edf8 50%, #ffb6c1 100%);
+  background: linear-gradient(135deg, #1b4332, 30%, #f2f5f1 60%, #52b788 100%);
 }
 .container {
   position: relative;
   width: 768px;
   height: 480px;
-  background: #f9cad1;
+  background: #d8f3dc;
   border-radius: 30px;
-  box-shadow: 0 20px 60px rgba(80, 110, 220, 0.2);
+  box-shadow: 0 20px 60px rgba(27, 67, 50, 0.15);
   overflow: hidden;
 }
 .form-box {
@@ -70,7 +70,7 @@ form h1 {
   transition: border-color 0.3s;
 }
 .input-box input:focus {
-  border-color: #5b8af5;
+  border-color: #2d6a4f;
   background: #fff;
 }
 .input-box input::placeholder {
@@ -91,7 +91,7 @@ form h1 {
 }
 .forgot-link a {
   font-size: 13px;
-  color: #5b8af5;
+  color: #2d6a4f;
   text-decoration: none;
 }
 .forgot-link a:hover {
@@ -100,7 +100,7 @@ form h1 {
 .btn {
   width: 100%;
   padding: 12px;
-  background: #5b8af5;
+  background: #2d6a4f;
   color: #fff;
   font-size: 15px;
   font-weight: 600;
@@ -112,7 +112,7 @@ form h1 {
     transform 0.1s;
 }
 .btn:hover {
-  background: #3a6fdf;
+  background: #1b4332;
 }
 .btn:active {
   transform: scale(0.98);
@@ -141,8 +141,8 @@ form p {
     color 0.3s;
 }
 .social-icons a:hover {
-  border-color: #5b8af5;
-  color: #5b8af5;
+  border-color: #2d6a4f;
+  color: #2d6a4f;
 }
 .toggle-box {
   position: absolute;
@@ -165,7 +165,7 @@ form p {
   justify-content: center;
   gap: 14px;
   padding: 30px;
-  background: #a9e1f7;
+  background: #40916c;
   border-radius: 30px;
   text-align: center;
   transition:
@@ -197,7 +197,7 @@ form p {
 }
 .toggle-panel .btn:hover {
   background: #fff;
-  color: #5b8af5;
+  color: #40916c;
 }
 .toggle-right {
   opacity: 0;

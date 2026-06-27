@@ -1,10 +1,12 @@
 {
-  "name": "Website Profil Zulfa",
-  "short_name": "Profil",
-  "start_url": "profile.html",
+  "name": "Zulfa's Travel & Nature Logs",
+  "short_name": "Travel Logs",
+  "description": "A travel blog PWA with offline support, notifications, and backend article management.",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#4CAF50",
+  "theme_color": "#2d6a4f",
   "icons": [
     {
       "src": "icon-192.png",
